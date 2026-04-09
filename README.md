@@ -1,1 +1,3 @@
-# .github
+# Textile Labs
+
+Building private superintelligence.
